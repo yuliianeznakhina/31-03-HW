@@ -1,0 +1,16 @@
+[
+    {   
+        "id" : "1",
+        "name" : "Laptop",
+        "price" : 55000,
+        "description" : "lorem ipsum",
+        "img" : "https://content.rozetka.com.ua/goods/images/big_tile/589958885.jpg"
+    } , 
+    {
+        "id" : "2",
+        "name" : "Tablet",
+        "price" : 23000,
+        "description" : "lorem ipsum",
+        "img" : "https://content2.rozetka.com.ua/goods/images/big_tile/557656691.jpg"
+    } 
+]
